@@ -1,0 +1,27 @@
+Script started on 2024-04-19 10:15:42-05:00 [TERM="xterm-256color" TTY="/dev/pts/6" COLUMNS="119" LINES="7"]
+[?2004h]0;joey@joeWork: ~/codeWork[01;32mjoey@joeWork[00m:[01;34m~/codeWork[00m$ ./por[K[Kroject5_Katz_jak0109 [K
+[?2004lBanner id: 904239635
+producer produce item 7
+consumer consume item 7
+producer produce item 14
+consumer consume item 14
+producer produce item 21
+consumer consume item 21
+producer produce item 28
+consumer consume item 28
+producer produce item 35
+consumer consume item 35
+producer produce item 42
+consumer consume item 42
+producer produce item 49
+consumer consume item 49
+producer produce item 56
+consumer consume item 56
+producer produce item 63
+consumer consume item 63
+producer produce item 70
+consumer consume item 70
+[?2004h]0;joey@joeWork: ~/codeWork[01;32mjoey@joeWork[00m:[01;34m~/codeWork[00m$ exist[K[Kt
+[?2004lexit
+
+Script done on 2024-04-19 10:15:58-05:00 [COMMAND_EXIT_CODE="0"]
